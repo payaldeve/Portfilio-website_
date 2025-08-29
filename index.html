@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Payal — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Payal - Frontend Developer | B.Tech CSE" />
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a class="brand" href="#home">Payal</a>
+      <button id="theme-toggle" aria-label="Toggle theme">🌓</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <h1>Hi, I'm <span class="accent">Payal</span></h1>
+        <h2 class="typing" id="typing"></h2>
+        <p class="lead">I build modern, responsive websites — Front-End Developer & B.Tech CSE student.</p>
+        <div class="hero-cta">
+          <a class="btn" href="resume.pdf" download>Download Resume</a>
+          <a class="btn outline" href="#projects">View Projects</a>
+        </div>
+        <div class="social">
+          <a href="https://github.com/payaldeve" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/payal-choudhary" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="avatar">P</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h3>About Me</h3>
+      <p>I am a B.Tech CSE student at Neelkanth Group of Institutions. I enjoy building UI, learning modern frontend tools, and participating in hackathons. I also completed a diploma in Polytechnic and multiple certifications.</p>
+      <div class="info-grid">
+        <div><strong>Email</strong><p><a href="mailto:payalc7332102@gmail.com">payalc7332102@gmail.com</a></p></div>
+        <div><strong>Phone</strong><p>7618641887</p></div>
+        <div><strong>Location</strong><p>India</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h3>Skills</h3>
+      <div class="skills-wrap">
+        <div class="skill">
+          <h4>HTML</h4>
+          <div class="bar"><div style="width:95%"></div></div>
+        </div>
+        <div class="skill">
+          <h4>CSS</h4>
+          <div class="bar"><div style="width:90%"></div></div>
+        </div>
+        <div class="skill">
+          <h4>JavaScript</h4>
+          <div class="bar"><div style="width:85%"></div></div>
+        </div>
+        <div class="skill">
+          <h4>React (Basic)</h4>
+          <div class="bar"><div style="width:70%"></div></div>
+        </div>
+        <div class="skill">
+          <h4>Python / Java</h4>
+          <div class="bar"><div style="width:65%"></div></div>
+        </div>
+        <div class="skill">
+          <h4>MySQL</h4>
+          <div class="bar"><div style="width:60%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h3>Projects</h3>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h4>Food Recipe Website</h4>
+          <p>Responsive recipe website built with HTML/CSS/JS. Features search & categories.</p>
+          <div class="links">
+            <a href="#" target="_blank">GitHub</a>
+            <a href="#" target="_blank">Live</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>Complaint Web App</h4>
+          <p>Multi-purpose complaint system for students & local issues (frontend prototype).</p>
+          <div class="links">
+            <a href="#" target="_blank">GitHub</a>
+            <a href="#" target="_blank">Live</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h4>Portfolio Website</h4>
+          <p>This portfolio (HTML/CSS/JS) with dark mode, responsive layout and animations.</p>
+          <div class="links">
+            <a href="#" target="_blank">GitHub</a>
+            <a href="#" target="_blank">Live</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h3>Contact</h3>
+      <p>Want to work together? Send a message — this example uses a simple frontend form (no backend).</p>
+      <form id="contact-form" class="contact-form" onsubmit="return false;">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" type="text" required placeholder="Your name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" required placeholder="you@example.com" />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required placeholder="How can I help?"></textarea>
+        </div>
+        <button class="btn" id="send-btn">Send Message</button>
+        <p id="contact-msg" class="muted"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Payal — Built with ❤️</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
